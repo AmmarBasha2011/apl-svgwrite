@@ -1,0 +1,20 @@
+{
+  "name": "svgwrite",
+  "package": "svgwrite",
+  "version": "1.0.0",
+  "title": "مكتبة svgwrite — رسم SVG للغة APL",
+  "description": "رسم SVG. كلمات عربية للغة APL تلف حزمة svgwrite.",
+  "entry": "svgwrite_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "svgwrite"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "svgwrite"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-svgwrite"
+}
